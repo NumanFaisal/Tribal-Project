@@ -1,0 +1,95 @@
+{
+  "app_name": "वैद्यम",
+  "onboarding": {
+    "welcome": "वैद्यम में स्वागत",
+    "select_language": "भाषा चुनें",
+    "disclaimer_title": "महत्वपूर्ण जानकारी",
+    "disclaimer_text": "यह ऐप केवल सलाह देता है। डॉक्टर नहीं है। आपातकाल में स्वास्थ्य सेवा से संपर्क करें।",
+    "accept": "समझा",
+    "continue": "आगे बढ़ें"
+  },
+  "home": {
+    "title": "मुख्य",
+    "talk_to_ai": "AI से बात करें",
+    "video_call": "डॉक्टर से वीडियो कॉल",
+    "triage": "लक्षण जांचें",
+    "medicines": "मेरी दवाइयां",
+    "guides": "स्वास्थ्य गाइड",
+    "settings": "सेटिंग"
+  },
+  "ai_chat": {
+    "title": "AI से बात",
+    "listening": "सुन रहा हूं...",
+    "tap_to_speak": "बोलने के लिए टैप करें",
+    "type_message": "सवाल लिखें...",
+    "ask": "पूछें",
+    "stop": "रोकें",
+    "copy": "कॉपी",
+    "share": "शेयर"
+  },
+  "triage": {
+    "title": "लक्षण जांच",
+    "age": "उम्र",
+    "sex": "लिंग",
+    "male": "पुरुष",
+    "female": "महिला",
+    "other": "अन्य",
+    "symptoms": "लक्षण",
+    "duration": "कब से?",
+    "fever": "बुखार?",
+    "yes": "हां",
+    "no": "नहीं",
+    "submit": "जांचें",
+    "risk_low": "कम जोखिम",
+    "risk_medium": "मध्यम जोखिम",
+    "risk_high": "ज्यादा जोखिम",
+    "what_to_do": "क्या करें",
+    "red_flags": "चेतावनी",
+    "see_doctor": "डॉक्टर दिखाएं"
+  },
+  "video": {
+    "title": "वीडियो कॉल",
+    "create_room": "रूम बनाएं",
+    "join_room": "रूम जॉइन करें",
+    "room_code": "रूम कोड",
+    "share_code": "कोड शेयर करें",
+    "enter_code": "कोड डालें",
+    "join": "जॉइन करें",
+    "low_bandwidth": "कम इंटरनेट मोड",
+    "end_call": "कॉल समाप्त"
+  },
+  "medicines": {
+    "title": "मेरी दवाइयां",
+    "add": "दवा जोड़ें",
+    "name": "दवा का नाम",
+    "dosage": "मात्रा",
+    "time": "समय",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "no_medicines": "कोई दवा नहीं"
+  },
+  "guides": {
+    "title": "स्वास्थ्य गाइड",
+    "search": "खोजें...",
+    "bookmark": "बुकमार्क",
+    "no_results": "कुछ नहीं मिला"
+  },
+  "settings": {
+    "title": "सेटिंग",
+    "language": "भाषा",
+    "voice_speed": "आवाज की गति",
+    "high_contrast": "उच्च कंट्रास्ट",
+    "clear_cache": "कैश साफ करें",
+    "data_safety": "डेटा सुरक्षा",
+    "about": "के बारे में"
+  },
+  "common": {
+    "cancel": "रद्द करें",
+    "ok": "ठीक है",
+    "error": "त्रुटि",
+    "loading": "लोड हो रहा...",
+    "offline": "ऑफलाइन हैं",
+    "disclaimer": "यह केवल शिक्षा के लिए है, निदान नहीं। आपातकाल में स्वास्थ्य सेवा बुलाएं।",
+    "back": "वापस"
+  }
+}

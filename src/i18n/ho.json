@@ -1,0 +1,95 @@
+{
+  "app_name": "ᱪᱤᱠᱤᱥᱛᱷᱟ",
+  "onboarding": {
+    "welcome": "ᱪᱤᱠᱤᱥᱛᱷᱟ ᱨᱮ ᱥᱚᱜᱚᱛ",
+    "select_language": "ᱟᱢᱟᱜ ᱯᱟᱹᱨᱥᱤ ᱵᱟᱪᱷᱟᱣ ᱢᱮ",
+    "disclaimer_title": "ᱢᱟᱦᱟᱢᱟᱱ ᱠᱷᱚᱵᱚᱨ",
+    "disclaimer_text": "ᱱᱚᱶᱟ ᱮᱯ ᱠᱷᱟᱹᱞᱤ ᱯᱚᱨᱟᱢᱚᱨᱥᱚ ᱮᱢᱟ ᱾ ᱰᱟᱹᱠᱛᱚᱨ ᱞᱮᱠᱟᱛᱮ ᱵᱟᱝ ᱾ ᱜᱮᱫ ᱞᱮᱠᱷᱟᱱ ᱰᱟᱹᱠᱛᱚᱨ ᱥᱟᱶ ᱠᱩᱞᱤ ᱢᱮ ᱾",
+    "accept": "ᱢᱮᱱᱟᱜᱼᱟ",
+    "continue": "ᱞᱟᱦᱟ"
+  },
+  "home": {
+    "title": "ᱜᱷᱚᱨ",
+    "talk_to_ai": "AI ᱥᱟᱶ ᱨᱚᱲ",
+    "video_call": "ᱰᱟᱹᱠᱛᱚᱨ ᱥᱟᱶ ᱠᱚᱞ",
+    "triage": "ᱪᱤᱱᱦᱟᱹ ᱧᱮᱞ",
+    "medicines": "ᱤᱧᱟᱜ ᱫᱟᱹᱣᱟᱹᱭ",
+    "guides": "ᱜᱟᱭᱤᱰ",
+    "settings": "ᱥᱟᱡᱟᱣ"
+  },
+  "ai_chat": {
+    "title": "AI ᱥᱟᱶ ᱨᱚᱲ",
+    "listening": "ᱟᱧᱡᱚᱢ...",
+    "tap_to_speak": "ᱨᱚᱲ ᱞᱟᱹᱜᱤᱫ ᱫᱚᱦᱚ ᱢᱮ",
+    "type_message": "ᱚᱞ ᱢᱮ...",
+    "ask": "ᱠᱩᱞᱤ",
+    "stop": "ᱛᱤᱝᱜᱩ",
+    "copy": "ᱱᱚᱠᱚᱞ",
+    "share": "ᱦᱟᱹᱴᱤᱧ"
+  },
+  "triage": {
+    "title": "ᱪᱤᱱᱦᱟᱹ ᱡᱟᱹᱪ",
+    "age": "ᱵᱚᱪᱷᱚᱨ",
+    "sex": "ᱡᱟᱹᱛᱤ",
+    "male": "ᱠᱚᱲᱟ",
+    "female": "ᱠᱩᱲᱤ",
+    "other": "ᱮᱴᱟᱜ",
+    "symptoms": "ᱪᱤᱱᱦᱟᱹ",
+    "duration": "ᱪᱮᱛᱟᱱ?",
+    "fever": "ᱡᱚᱨ?",
+    "yes": "ᱦᱮᱸ",
+    "no": "ᱵᱟᱝ",
+    "submit": "ᱡᱟᱹᱪ",
+    "risk_low": "ᱠᱚᱢ ᱡᱚᱠᱷᱤᱢ",
+    "risk_medium": "ᱛᱟᱞᱟ ᱡᱚᱠᱷᱤᱢ",
+    "risk_high": "ᱵᱟᱹᱲᱛᱤ ᱡᱚᱠᱷᱤᱢ",
+    "what_to_do": "ᱪᱮᱫ ᱠᱟᱹᱢᱤ",
+    "red_flags": "ᱦᱩᱥᱤᱭᱟᱹᱨ",
+    "see_doctor": "ᱰᱟᱹᱠᱛᱚᱨ ᱧᱮᱞ"
+  },
+  "video": {
+    "title": "ᱵᱤᱰᱤᱭᱳ ᱠᱚᱞ",
+    "create_room": "ᱨᱩᱢ ᱛᱮᱭᱟᱨ",
+    "join_room": "ᱨᱩᱢ ᱥᱮᱞᱮᱫ",
+    "room_code": "ᱨᱩᱢ ᱠᱳᱰ",
+    "share_code": "ᱠᱳᱰ ᱦᱟᱹᱴᱤᱧ",
+    "enter_code": "ᱠᱳᱰ ᱟᱫᱮᱨ",
+    "join": "ᱥᱮᱞᱮᱫ",
+    "low_bandwidth": "ᱠᱚᱢ ᱤᱱᱴᱚᱨᱱᱮᱴ",
+    "end_call": "ᱠᱚᱞ ᱵᱚᱸᱫ"
+  },
+  "medicines": {
+    "title": "ᱤᱧᱟᱜ ᱫᱟᱹᱣᱟᱹᱭ",
+    "add": "ᱫᱟᱹᱣᱟᱹᱭ ᱥᱮᱞᱮᱫ",
+    "name": "ᱧᱩᱛᱩᱢ",
+    "dosage": "ᱢᱟᱛᱨᱟ",
+    "time": "ᱚᱠᱛᱚ",
+    "save": "ᱥᱟᱧᱪᱟᱣ",
+    "delete": "ᱜᱮᱫ",
+    "no_medicines": "ᱡᱟᱦᱟᱸᱱ ᱫᱟᱹᱣᱟᱹᱭ ᱵᱟᱹᱱᱩᱜᱼᱟ"
+  },
+  "guides": {
+    "title": "ᱪᱤᱠᱤᱥᱛᱷᱟ ᱜᱟᱭᱤᱰ",
+    "search": "ᱥᱮᱸᱫᱽᱨᱟ...",
+    "bookmark": "ᱪᱤᱱᱦᱟᱹ",
+    "no_results": "ᱵᱟᱹᱱᱩᱜᱼᱟ"
+  },
+  "settings": {
+    "title": "ᱥᱟᱡᱟᱣ",
+    "language": "ᱯᱟᱹᱨᱥᱤ",
+    "voice_speed": "ᱥᱟᱲᱮ ᱛᱮᱡᱽ",
+    "high_contrast": "ᱩᱥᱠᱟᱹ ᱨᱚᱝ",
+    "clear_cache": "ᱠᱮᱪ ᱥᱟᱯᱷᱟ",
+    "data_safety": "ᱰᱟᱴᱟ ᱨᱩᱠᱷᱤᱭᱟᱹ",
+    "about": "ᱵᱟᱵᱚᱛ"
+  },
+  "common": {
+    "cancel": "ᱵᱟᱹᱰᱨᱟᱹ",
+    "ok": "ᱴᱷᱤᱠ",
+    "error": "ᱵᱷᱩᱞ",
+    "loading": "ᱞᱳᱰᱤᱝ...",
+    "offline": "ᱳᱯᱷᱞᱟᱭᱤᱱ",
+    "disclaimer": "ᱱᱚᱶᱟ ᱠᱷᱟᱹᱞᱤ ᱥᱮᱪᱮᱫ ᱠᱷᱚᱵᱚᱨ ᱠᱟᱱᱟ ᱾ ᱜᱮᱫ ᱞᱮᱠᱷᱟᱱ ᱰᱟᱹᱠᱛᱚᱨ ᱠᱚᱞ ᱢᱮ ᱾",
+    "back": "ᱛᱟᱭᱚᱢ"
+  }
+}
